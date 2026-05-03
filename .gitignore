@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.swp
+.DS_Store
+.env
+data/
+course/runs/
+course/progress/
+examples/*/runs/
+examples/*/progress/
+frontend/node_modules/
+frontend/dist/
